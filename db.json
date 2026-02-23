@@ -1,0 +1,68 @@
+{
+  "store_info": [
+    {
+      "id": 1,
+      "name": "Coffee R Us",
+      "description": "The go to store for your coffee needs",
+      "phone_number": "555-5555"
+    }
+  ],
+  "coffee": [
+    {
+      "id": 1,
+      "description": "Medium Roast, nutty flavor",
+      "name": "Vanilla Bean",
+      "origin": "Colombia",
+      "price": 10.00
+    },
+    {
+      "id": 2,
+      "description": "Dark Roast, Rich flavor",
+      "name": "House Blend",
+      "origin": "Vietnam",
+      "price": 12.00
+    },
+    {
+      "id": 3,
+      "description": "Light Roast, bright and floral",
+      "name": "Ethiopian Sunrise",
+      "origin": "Ethiopia",
+      "price": 14.00
+    },
+    {
+      "id": 4,
+      "description": "Medium-Dark Roast, smooth and balanced",
+      "name": "Brazilian Santos",
+      "origin": "Brazil",
+      "price": 11.50
+    },
+    {
+      "id": 5,
+      "description": "Dark Roast, bold and intense",
+      "name": "Sumatra Mandheling",
+      "origin": "Indonesia",
+      "price": 13.50
+    },
+    {
+      "id": 6,
+      "description": "Single Origin, fruity notes",
+      "name": "Kenyan AA",
+      "origin": "Kenya",
+      "price": 15.00
+    },
+    {
+      "id": 7,
+      "description": "Medium Roast, chocolate undertones",
+      "name": "Guatemala Antigua",
+      "origin": "Guatemala",
+      "price": 12.50
+    },
+    {
+      "id": 8,
+      "description": "Light Roast, complex flavor profile",
+      "name": "Costa Rica Tarrazú",
+      "origin": "Costa Rica",
+      "price": 14.50
+    }
+  ]
+}

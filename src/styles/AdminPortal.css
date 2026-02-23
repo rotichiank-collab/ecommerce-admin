@@ -1,0 +1,163 @@
+/* Admin Portal Styles */
+.admin-portal {
+  background-color: #f5f5f5;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.admin-portal h1 {
+  font-size: 32px;
+  color: #333;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.admin-portal h2 {
+  font-size: 24px;
+  color: #333;
+  margin-top: 32px;
+  margin-bottom: 20px;
+}
+
+.message {
+  max-width: 1200px;
+  margin: 0 auto 24px;
+  padding: 16px 20px;
+  border-radius: 4px;
+  font-weight: 600;
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.message-success {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+  border-left: 4px solid #2e7d32;
+}
+
+.message-error {
+  background-color: #ffebee;
+  color: #c62828;
+  border-left: 4px solid #c62828;
+}
+
+.add-product-button {
+  display: block;
+  margin: 0 auto 32px;
+  background-color: #8b7355;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.add-product-button:hover {
+  background-color: #9d8468;
+}
+
+.form-container {
+  max-width: 500px;
+  margin: 0 auto 40px;
+}
+
+.form-container h2 {
+  margin-top: 0;
+  text-align: center;
+}
+
+.admin-products-section {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.loading-message,
+.error-message,
+.no-products {
+  text-align: center;
+  font-size: 16px;
+  padding: 20px;
+  color: #666;
+  background-color: white;
+  border-radius: 4px;
+}
+
+.error-message {
+  background-color: #fee;
+  color: #c33;
+}
+
+.no-products {
+  background-color: #f0f0f0;
+  color: #999;
+}
+
+.admin-products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.admin-product-item {
+  position: relative;
+}
+
+.delete-button {
+  width: 100%;
+  background-color: #c62828;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  margin-top: 12px;
+  transition: background-color 0.3s ease;
+}
+
+.delete-button:hover {
+  background-color: #ad1457;
+}
+
+.delete-button:active {
+  transform: scale(0.98);
+}
+
+@media (max-width: 768px) {
+  .admin-portal {
+    padding: 20px 16px;
+  }
+
+  .admin-portal h1 {
+    font-size: 24px;
+  }
+
+  .admin-products-grid {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-products-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .add-product-button {
+    width: 100%;
+  }
+}
